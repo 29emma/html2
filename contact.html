@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About | Emma Bui</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Specific layouts for the About content */
+        .about-header {
+            margin-bottom: 40px;
+            animation: fadeIn 1s ease;
+        }
+        
+        .bio-text {
+            font-size: 1.15rem;
+            line-height: 1.8;
+            margin-bottom: 30px;
+            max-width: 500px;
+        }
+
+        .details-list {
+            list-style: none;
+            margin-bottom: 40px;
+        }
+
+        .details-list li {
+            margin-bottom: 10px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .form-area {
+            border-top: 1px solid rgba(0,0,0,0.05);
+            padding-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <nav>
+        <div class="logo">EMMA BUI</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="design.html">Design</a></li>
+            <li><a href="photography.html">Photography</a></li>
+            <li><a href="contact.html">About</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="about-grid">
+            <div class="photo-stack">
+                <img src="me1.png" alt="Emma Bui" class="img-1">
+                <img src="me2.png" alt="Creative Space" class="img-2">
+            </div>
+
+            <div class="about-content">
+                <div class="about-header">
+                    <h1 style="font-size: 3.5rem; line-height: 1;">Emma Bui</h1>
+                    <p style="color: var(--pink); font-weight: 700; text-transform: uppercase; letter-spacing: 2px;">Designer & Photographer</p>
+                </div>
+
+                <div class="bio-text">
+                    <p>Hi! I'm a visual creator based in the city. I believe that every project has a story to tell, and I use soft palettes and clean lines to bring those stories to life.</p>
+                    <br>
+                    <p>This portfolio is a collection of my favorite 20 works across photography and digital design.</p>
+                </div>
+
+                <ul class="details-list">
+                    <li>📍 Currently based in California</li>
+                    <li>🎨 Specializing in Minimal Aesthetics</li>
+                    <li>plays tennis</li>
+                </ul>
+
+                <div class="form-area">
+                    <h3 style="margin-bottom: 20px;">Let's Create Together</h3>
+                    <form style="display: flex; flex-direction: column; gap: 12px;">
+                        <input type="text" placeholder="Name" style="padding: 15px; border-radius: 12px; border: 1px solid #ddd; background: white;">
+                        <input type="email" placeholder="Email" style="padding: 15px; border-radius: 12px; border: 1px solid #ddd; background: white;">
+                        <textarea placeholder="Tell me about your vision..." style="padding: 15px; border-radius: 12px; border: 1px solid #ddd; background: white;" rows="3"></textarea>
+                        <button type="submit" style="padding: 15px; background: var(--pink); color: white; border: none; border-radius: 50px; font-weight: 700; cursor: pointer; transition: 0.3s;">Send Message ✨</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
