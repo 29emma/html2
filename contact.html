@@ -2,91 +2,106 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>About | Emma Bui</title>
-    <link rel="stylesheet" href="styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Contact & About | My Aesthetic Space</title>
     <style>
-        /* Specific layouts for the About content */
-        .about-header {
-            margin-bottom: 40px;
-            animation: fadeIn 1s ease;
+        /* Specific layout for the About/Contact hybrid */
+        .about-wrapper {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 60px;
+            text-align: left;
+            margin-top: 40px;
+            flex-wrap: wrap; /* Stack on mobile */
         }
-        
-        .bio-text {
-            font-size: 1.15rem;
-            line-height: 1.8;
-            margin-bottom: 30px;
+
+        .profile-side {
+            flex: 1;
+            max-width: 450px;
+        }
+
+        .content-side {
+            flex: 1;
             max-width: 500px;
         }
 
-        .details-list {
-            list-style: none;
-            margin-bottom: 40px;
-        }
-
-        .details-list li {
+        .content-side h2 {
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
             margin-bottom: 10px;
-            font-weight: 600;
-            display: flex;
-            align-items: center;
-            gap: 10px;
+            color: #FADADD; /* Soft Pink Accent */
         }
 
-        .form-area {
-            border-top: 1px solid rgba(0,0,0,0.05);
-            padding-top: 40px;
+        .bio-text {
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+        }
+
+        .contact-links {
+            list-style: none;
+        }
+
+        .contact-links li {
+            margin-bottom: 15px;
+        }
+
+        .contact-links a {
+            color: #3E2723;
+            text-decoration: none;
+            border-bottom: 1px solid #3E2723;
+            padding-bottom: 2px;
+            transition: all 0.3s ease;
+        }
+
+        .contact-links a:hover {
+            color: #FADADD;
+            border-bottom-color: #FADADD;
+            padding-left: 10px;
         }
     </style>
 </head>
 <body>
-    <div class="blob blob-1"></div>
-    <div class="blob blob-2"></div>
 
     <nav>
-        <div class="logo">EMMA BUI</div>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="design.html">Design</a></li>
-            <li><a href="photography.html">Photography</a></li>
-            <li><a href="contact.html">About</a></li>
-        </ul>
+        <a href="index.html">Home</a>
+        <a href="design.html">Design</a>
+        <a href="photography.html">Photography</a>
+        <a href="contact.html">About & Contact</a>
     </nav>
 
     <div class="container">
-        <div class="about-grid">
-            <div class="photo-stack">
-                <img src="me1.png" alt="Emma Bui" class="img-1">
-                <img src="me2.png" alt="Creative Space" class="img-2">
+        <div class="about-wrapper">
+            
+            <div class="profile-side">
+                <div class="img-container" style="height: 600px;">
+                    <img src="me1.png" alt="Profile Picture">
+                </div>
             </div>
 
-            <div class="about-content">
-                <div class="about-header">
-                    <h1 style="font-size: 3.5rem; line-height: 1;">Emma Bui</h1>
-                    <p style="color: var(--pink); font-weight: 700; text-transform: uppercase; letter-spacing: 2px;">Designer & Photographer</p>
-                </div>
+            <div class="content-side">
+                <h2>The Mind Behind the Lens</h2>
+                <h1>Hi, I'm [Your Name]</h1>
+                
+                <p class="bio-text">
+                    I am a creator driven by soft light, minimalist textures, and the intersection of digital and organic design. 
+                    This space is a collection of my favorite moments—from the golden hues of a sunset to the clean lines of 
+                    modern furniture.
+                </p>
 
-                <div class="bio-text">
-                    <p>Hi! I'm a visual creator based in the city. I believe that every project has a story to tell, and I use soft palettes and clean lines to bring those stories to life.</p>
-                    <br>
-                    <p>This portfolio is a collection of my favorite 20 works across photography and digital design.</p>
-                </div>
-
-                <ul class="details-list">
-                    <li>📍 Currently based in California</li>
-                    <li>🎨 Specializing in Minimal Aesthetics</li>
-                    <li>plays tennis</li>
+                <h2>Let's Connect</h2>
+                <ul class="contact-links">
+                    <li>Email: <a href="mailto:hello@yoursite.com">hello@yoursite.com</a></li>
+                    <li>Instagram: <a href="#">@yourhandle</a></li>
+                    <li>Twitter: <a href="#">@yourhandle</a></li>
+                    <li>LinkedIn: <a href="#">In/YourName</a></li>
                 </ul>
-
-                <div class="form-area">
-                    <h3 style="margin-bottom: 20px;">Let's Create Together</h3>
-                    <form style="display: flex; flex-direction: column; gap: 12px;">
-                        <input type="text" placeholder="Name" style="padding: 15px; border-radius: 12px; border: 1px solid #ddd; background: white;">
-                        <input type="email" placeholder="Email" style="padding: 15px; border-radius: 12px; border: 1px solid #ddd; background: white;">
-                        <textarea placeholder="Tell me about your vision..." style="padding: 15px; border-radius: 12px; border: 1px solid #ddd; background: white;" rows="3"></textarea>
-                        <button type="submit" style="padding: 15px; background: var(--pink); color: white; border: none; border-radius: 50px; font-weight: 700; cursor: pointer; transition: 0.3s;">Send Message ✨</button>
-                    </form>
-                </div>
             </div>
+
         </div>
     </div>
+
 </body>
 </html>
