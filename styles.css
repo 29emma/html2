@@ -1,125 +1,121 @@
-/* Global Reset & Typography */
+/* Global Settings */
+:root {
+    --bg-color: #E5E4E2; /* Light Stone/Beige */
+    --accent-pink: #F2D2D7; /* Baby/Dusty Pink */
+    --text-coffee: #3E2723;
+    --radius: 30px;
+}
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    transition: all 0.4s ease-in-out;
 }
 
 body {
-    background-color: #F5F5DC;
-    color: #3E2723;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    line-height: 1.6;
+    background-color: var(--bg-color);
+    color: var(--text-coffee);
+    font-family: 'Inter', sans-serif;
     overflow-x: hidden;
+    opacity: 0;
+    animation: pageFadeIn 1.2s ease forwards;
 }
 
-/* Glass-morphism Navigation */
+@keyframes pageFadeIn {
+    to { opacity: 1; }
+}
+
+/* Glass-morphism Nav */
 nav {
     position: sticky;
-    top: 0;
+    top: 20px;
     z-index: 1000;
+    width: 90%;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    background: rgba(242, 210, 215, 0.4);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border-radius: 50px;
     display: flex;
-    justify-content: center;
-    padding: 1.5rem;
-    background: rgba(250, 218, 221, 0.4); /* Soft Pink with Alpha */
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    border-bottom: 1px solid rgba(62, 39, 35, 0.1);
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.3);
 }
 
 nav a {
     text-decoration: none;
-    color: #3E2723;
-    margin: 0 20px;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 1px;
+    color: var(--text-coffee);
+    font-weight: 500;
+    transition: 0.4s;
 }
 
 nav a:hover {
-    color: #FFF4B0; /* Muted Yellow */
-    transform: scale(1.1);
+    color: white;
+    transform: translateY(-2px);
 }
 
-/* Image Logic */
-.img-container {
+/* Image Container Logic - Prevents Warping */
+.img-frame {
     width: 100%;
-    border-radius: 30px;
-    border: 1px solid rgba(62, 39, 35, 0.2);
+    height: 400px; /* Fixed height for uniformity */
+    border-radius: var(--radius);
     overflow: hidden;
-    background-color: #FADADD;
+    border: 1px solid rgba(62, 39, 35, 0.1);
+    position: relative;
 }
 
 img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
-    display: block;
+    object-fit: cover; /* This prevents stretching/warping */
+    transition: transform 0.8s cubic-bezier(0.2, 1, 0.3, 1);
 }
 
-img:hover {
-    transform: scale(1.03);
+.img-frame:hover img {
+    transform: scale(1.08);
 }
 
-/* Layout Grids */
+/* Slideshow */
+.hero-slider {
+    height: 60vh;
+    margin-bottom: 2rem;
+}
+
+.hero-slider img {
+    position: absolute;
+    opacity: 0;
+    animation: slideFade 12s infinite;
+}
+
+@keyframes slideFade {
+    0%, 20% { opacity: 0; }
+    33%, 53% { opacity: 1; }
+    66%, 100% { opacity: 0; }
+}
+
+.hero-slider img:nth-child(2) { animation-delay: 4s; }
+.hero-slider img:nth-child(3) { animation-delay: 8s; }
+
+/* Grid Systems */
 .container {
-    max-width: 1200px;
-    margin: 40px auto;
+    max-width: 1100px;
+    margin: 50px auto;
     padding: 0 20px;
 }
 
-.grid-3 {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-}
-
-.grid-gallery {
+.grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 20px;
+    gap: 30px;
 }
 
-/* Slideshow Animation */
-.slideshow {
-    height: 500px;
-    position: relative;
-    margin-bottom: 40px;
-}
-
-.slideshow img {
-    position: absolute;
-    top: 0;
-    left: 0;
-    opacity: 0;
-    animation: fadeCycle 12s infinite;
-}
-
-@keyframes fadeCycle {
-    0% { opacity: 0; }
-    10% { opacity: 1; }
-    33% { opacity: 1; }
-    43% { opacity: 0; }
-    100% { opacity: 0; }
-}
-
-.slideshow img:nth-child(2) { animation-delay: 4s; }
-.slideshow img:nth-child(3) { animation-delay: 8s; }
-
-/* Contact Split Screen */
-.split-screen {
-    display: flex;
+/* Layout Specifics */
+.split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
     align-items: center;
-    gap: 50px;
-    min-height: 70vh;
 }
 
-.split-left, .split-right {
-    flex: 1;
-}
-
-h1, h2 {
-    margin-bottom: 20px;
-    font-weight: 300;
-}
+h1 { font-size: 2.5rem; font-weight: 200; margin-bottom: 1.5rem; }
