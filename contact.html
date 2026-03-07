@@ -2,110 +2,26 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>About & Contact | Aesthetic Space</title>
-    <style>
-        .about-split {
-            display: grid;
-            grid-template-columns: 1.2fr 1fr; /* Image is slightly wider than text */
-            gap: 80px;
-            align-items: start;
-            text-align: left;
-            margin-top: 40px;
-        }
-
-        .bio-content h2 {
-            font-size: 0.8rem;
-            text-transform: uppercase;
-            letter-spacing: 3px;
-            color: var(--pink);
-            margin-bottom: 20px;
-        }
-
-        .bio-content p {
-            font-size: 1.4rem;
-            font-weight: 300;
-            line-height: 1.8;
-            margin-bottom: 50px;
-        }
-
-        .contact-methods {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 20px;
-        }
-
-        .method-item h3 {
-            font-size: 0.7rem;
-            text-transform: uppercase;
-            opacity: 0.5;
-            margin-bottom: 10px;
-        }
-
-        .method-item a {
-            color: var(--coffee);
-            text-decoration: none;
-            font-size: 1.1rem;
-            transition: var(--transition);
-            display: inline-block;
-        }
-
-        .method-item a:hover {
-            color: var(--pink);
-            transform: translateX(5px);
-        }
-
-        @media (max-width: 900px) {
-            .about-split { grid-template-columns: 1fr; gap: 40px; }
-            .bio-content p { font-size: 1.1rem; }
-        }
-    </style>
+    <link rel="stylesheet" href="styles.css">
+    <title>Contact</title>
 </head>
 <body>
-
     <nav>
         <a href="index.html">Home</a>
         <a href="design.html">Design</a>
         <a href="photography.html">Photography</a>
         <a href="contact.html">Contact</a>
     </nav>
-
     <div class="container">
-        <div class="about-split">
-            <div class="card">
-                <img src="me1.png" alt="About Me">
-            </div>
-
-            <div class="bio-content">
-                <h2>The Aesthetic</h2>
-                <p>
-                    I am a multi-disciplinary creator focused on the harmony between soft textures and digital precision. 
-                    Every project is an exercise in finding the "quiet" in a loud world.
-                </p>
-
-                <h2>Let's Collaborate</h2>
-                <div class="contact-methods">
-                    <div class="method-item">
-                        <h3>General Inquiry</h3>
-                        <a href="mailto:hello@yoursite.com">hello@yoursite.com</a>
-                    </div>
-                    <div class="method-item">
-                        <h3>Social</h3>
-                        <a href="#">Instagram</a>
-                    </div>
-                    <div class="method-item">
-                        <h3>Professional</h3>
-                        <a href="#">LinkedIn</a>
-                    </div>
-                    <div class="method-item">
-                        <h3>Updates</h3>
-                        <a href="#">Newsletter</a>
-                    </div>
-                </div>
+        <div class="contact-flex">
+            <div class="card contact-image"><img src="me1.png"></div>
+            <div class="contact-info">
+                <h1>About Me</h1>
+                <p>Curating minimalist aesthetics and fluid digital experiences.</p>
+                <br>
+                <a href="mailto:hello@yoursite.com" style="color:var(--coffee); text-decoration:none; border-bottom:1px solid var(--coffee);">Email Me</a>
             </div>
         </div>
     </div>
-
 </body>
 </html>
