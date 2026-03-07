@@ -4,62 +4,61 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <title>Contact & About | My Aesthetic Space</title>
+    <title>About & Contact | Aesthetic Space</title>
     <style>
-        /* Specific layout for the About/Contact hybrid */
-        .about-wrapper {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 60px;
+        .about-split {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr; /* Image is slightly wider than text */
+            gap: 80px;
+            align-items: start;
             text-align: left;
             margin-top: 40px;
-            flex-wrap: wrap; /* Stack on mobile */
         }
 
-        .profile-side {
-            flex: 1;
-            max-width: 450px;
-        }
-
-        .content-side {
-            flex: 1;
-            max-width: 500px;
-        }
-
-        .content-side h2 {
-            font-size: 1.2rem;
+        .bio-content h2 {
+            font-size: 0.8rem;
             text-transform: uppercase;
-            letter-spacing: 2px;
+            letter-spacing: 3px;
+            color: var(--pink);
+            margin-bottom: 20px;
+        }
+
+        .bio-content p {
+            font-size: 1.4rem;
+            font-weight: 300;
+            line-height: 1.8;
+            margin-bottom: 50px;
+        }
+
+        .contact-methods {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .method-item h3 {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            opacity: 0.5;
             margin-bottom: 10px;
-            color: #FADADD; /* Soft Pink Accent */
         }
 
-        .bio-text {
-            margin-bottom: 30px;
-            font-size: 1.1rem;
-        }
-
-        .contact-links {
-            list-style: none;
-        }
-
-        .contact-links li {
-            margin-bottom: 15px;
-        }
-
-        .contact-links a {
-            color: #3E2723;
+        .method-item a {
+            color: var(--coffee);
             text-decoration: none;
-            border-bottom: 1px solid #3E2723;
-            padding-bottom: 2px;
-            transition: all 0.3s ease;
+            font-size: 1.1rem;
+            transition: var(--transition);
+            display: inline-block;
         }
 
-        .contact-links a:hover {
-            color: #FADADD;
-            border-bottom-color: #FADADD;
-            padding-left: 10px;
+        .method-item a:hover {
+            color: var(--pink);
+            transform: translateX(5px);
+        }
+
+        @media (max-width: 900px) {
+            .about-split { grid-template-columns: 1fr; gap: 40px; }
+            .bio-content p { font-size: 1.1rem; }
         }
     </style>
 </head>
@@ -69,37 +68,42 @@
         <a href="index.html">Home</a>
         <a href="design.html">Design</a>
         <a href="photography.html">Photography</a>
-        <a href="contact.html">About & Contact</a>
+        <a href="contact.html">Contact</a>
     </nav>
 
     <div class="container">
-        <div class="about-wrapper">
-            
-            <div class="profile-side">
-                <div class="img-container" style="height: 600px;">
-                    <img src="me1.png" alt="Profile Picture">
-                </div>
+        <div class="about-split">
+            <div class="card">
+                <img src="me1.png" alt="About Me">
             </div>
 
-            <div class="content-side">
-                <h2>The Mind Behind the Lens</h2>
-                <h1>Hi, I'm [Your Name]</h1>
-                
-                <p class="bio-text">
-                    I am a creator driven by soft light, minimalist textures, and the intersection of digital and organic design. 
-                    This space is a collection of my favorite moments—from the golden hues of a sunset to the clean lines of 
-                    modern furniture.
+            <div class="bio-content">
+                <h2>The Aesthetic</h2>
+                <p>
+                    I am a multi-disciplinary creator focused on the harmony between soft textures and digital precision. 
+                    Every project is an exercise in finding the "quiet" in a loud world.
                 </p>
 
-                <h2>Let's Connect</h2>
-                <ul class="contact-links">
-                    <li>Email: <a href="mailto:hello@yoursite.com">hello@yoursite.com</a></li>
-                    <li>Instagram: <a href="#">@yourhandle</a></li>
-                    <li>Twitter: <a href="#">@yourhandle</a></li>
-                    <li>LinkedIn: <a href="#">In/YourName</a></li>
-                </ul>
+                <h2>Let's Collaborate</h2>
+                <div class="contact-methods">
+                    <div class="method-item">
+                        <h3>General Inquiry</h3>
+                        <a href="mailto:hello@yoursite.com">hello@yoursite.com</a>
+                    </div>
+                    <div class="method-item">
+                        <h3>Social</h3>
+                        <a href="#">Instagram</a>
+                    </div>
+                    <div class="method-item">
+                        <h3>Professional</h3>
+                        <a href="#">LinkedIn</a>
+                    </div>
+                    <div class="method-item">
+                        <h3>Updates</h3>
+                        <a href="#">Newsletter</a>
+                    </div>
+                </div>
             </div>
-
         </div>
     </div>
 
